@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Weather.Abstractions</name>
+    </assembly>
+    <members>
+        <member name="T:Weather.Abstractions.IDisplay">
+            <summary>
+            Contract for UI display elements in the weather app.
+            </summary>
+        </member>
+        <member name="M:Weather.Abstractions.IDisplay.Display">
+            <summary>
+            Renders the current view to the console (or any output).
+            </summary>
+        </member>
+        <member name="T:Weather.Abstractions.IObserver">
+            <summary>
+            Observer that receives weather updates from a subject.
+            </summary>
+        </member>
+        <member name="M:Weather.Abstractions.IObserver.Update(Weather.Abstractions.WeatherInfo)">
+            <summary>
+            Called by the subject when new weather data is available.
+            </summary>
+            <param name="data">The latest weather reading.</param>
+        </member>
+        <member name="T:Weather.Abstractions.ISubject">
+            <summary>
+            Subject in the Observer pattern.
+            </summary>
+        </member>
+        <member name="M:Weather.Abstractions.ISubject.RegisterObserver(Weather.Abstractions.IObserver)">
+            <summary>Registers an observer for updates.</summary>
+        </member>
+        <member name="M:Weather.Abstractions.ISubject.RemoveObserver(Weather.Abstractions.IObserver)">
+            <summary>Removes an observer.</summary>
+        </member>
+        <member name="M:Weather.Abstractions.ISubject.NotifyObservers">
+            <summary>Notifies all observers with the latest data.</summary>
+        </member>
+        <member name="T:Weather.Abstractions.WeatherInfo">
+            <summary>
+            Immutable snapshot of a weather reading.
+            </summary>
+            <param name="TemperatureC">Temperature in °C.</param>
+            <param name="HumidityPct">Relative humidity in percent (0-100).</param>
+            <param name="PressurehPa">Barometric pressure in hPa.</param>
+            <param name="Timestamp">Time the reading was taken.</param>
+        </member>
+        <member name="M:Weather.Abstractions.WeatherInfo.#ctor(System.Single,System.Single,System.Single,System.DateTime)">
+            <summary>
+            Immutable snapshot of a weather reading.
+            </summary>
+            <param name="TemperatureC">Temperature in °C.</param>
+            <param name="HumidityPct">Relative humidity in percent (0-100).</param>
+            <param name="PressurehPa">Barometric pressure in hPa.</param>
+            <param name="Timestamp">Time the reading was taken.</param>
+        </member>
+        <member name="P:Weather.Abstractions.WeatherInfo.TemperatureC">
+            <summary>Temperature in °C.</summary>
+        </member>
+        <member name="P:Weather.Abstractions.WeatherInfo.HumidityPct">
+            <summary>Relative humidity in percent (0-100).</summary>
+        </member>
+        <member name="P:Weather.Abstractions.WeatherInfo.PressurehPa">
+            <summary>Barometric pressure in hPa.</summary>
+        </member>
+        <member name="P:Weather.Abstractions.WeatherInfo.Timestamp">
+            <summary>Time the reading was taken.</summary>
+        </member>
+    </members>
+</doc>

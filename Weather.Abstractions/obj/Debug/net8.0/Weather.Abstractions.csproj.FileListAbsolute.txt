@@ -1,0 +1,13 @@
+C:\Users\Zeeshan\Desktop\WeatherMonitoringSystem\Weather.Abstractions\bin\Debug\net8.0\Weather.Abstractions.deps.json
+C:\Users\Zeeshan\Desktop\WeatherMonitoringSystem\Weather.Abstractions\bin\Debug\net8.0\Weather.Abstractions.dll
+C:\Users\Zeeshan\Desktop\WeatherMonitoringSystem\Weather.Abstractions\bin\Debug\net8.0\Weather.Abstractions.pdb
+C:\Users\Zeeshan\Desktop\WeatherMonitoringSystem\Weather.Abstractions\bin\Debug\net8.0\Weather.Abstractions.xml
+C:\Users\Zeeshan\Desktop\WeatherMonitoringSystem\Weather.Abstractions\obj\Debug\net8.0\Weather.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Zeeshan\Desktop\WeatherMonitoringSystem\Weather.Abstractions\obj\Debug\net8.0\Weather.Abstractions.AssemblyInfoInputs.cache
+C:\Users\Zeeshan\Desktop\WeatherMonitoringSystem\Weather.Abstractions\obj\Debug\net8.0\Weather.Abstractions.AssemblyInfo.cs
+C:\Users\Zeeshan\Desktop\WeatherMonitoringSystem\Weather.Abstractions\obj\Debug\net8.0\Weather.Abstractions.csproj.CoreCompileInputs.cache
+C:\Users\Zeeshan\Desktop\WeatherMonitoringSystem\Weather.Abstractions\obj\Debug\net8.0\Weather.Abstractions.dll
+C:\Users\Zeeshan\Desktop\WeatherMonitoringSystem\Weather.Abstractions\obj\Debug\net8.0\refint\Weather.Abstractions.dll
+C:\Users\Zeeshan\Desktop\WeatherMonitoringSystem\Weather.Abstractions\obj\Debug\net8.0\Weather.Abstractions.xml
+C:\Users\Zeeshan\Desktop\WeatherMonitoringSystem\Weather.Abstractions\obj\Debug\net8.0\Weather.Abstractions.pdb
+C:\Users\Zeeshan\Desktop\WeatherMonitoringSystem\Weather.Abstractions\obj\Debug\net8.0\ref\Weather.Abstractions.dll

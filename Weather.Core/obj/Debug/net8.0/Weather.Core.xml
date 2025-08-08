@@ -1,0 +1,120 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Weather.Core</name>
+    </assembly>
+    <members>
+        <member name="T:Weather.Core.Displays.CurrentConditionsDisplay">
+            <summary>
+            Observer + Decorator: wraps a base current-conditions display and adds
+            additional information (e.g., timestamp).
+            </summary>
+        </member>
+        <member name="M:Weather.Core.Displays.CurrentConditionsDisplay.#ctor(Weather.Abstractions.IDisplay)">
+            <summary>Creates the decorator that also listens for weather updates.</summary>
+            <param name="inner">The base current-conditions display.</param>
+        </member>
+        <member name="M:Weather.Core.Displays.CurrentConditionsDisplay.Update(Weather.Abstractions.WeatherInfo)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Weather.Core.Displays.CurrentConditionsDisplay.Display">
+            <inheritdoc/>
+        </member>
+        <member name="T:Weather.Core.Displays.DisplayDecorator">
+            <summary>
+            Base class for display decorators.
+            </summary>
+        </member>
+        <member name="F:Weather.Core.Displays.DisplayDecorator.Inner">
+            <summary>The wrapped display component.</summary>
+        </member>
+        <member name="M:Weather.Core.Displays.DisplayDecorator.#ctor(Weather.Abstractions.IDisplay)">
+            <summary>Creates a decorator.</summary>
+            <param name="inner">The component to decorate.</param>
+        </member>
+        <member name="M:Weather.Core.Displays.DisplayDecorator.Display">
+            <inheritdoc/>
+        </member>
+        <member name="T:Weather.Core.Displays.ForecastDisplay">
+            <summary>
+            Observer that prints a naive forecast based on pressure trend.
+            </summary>
+        </member>
+        <member name="M:Weather.Core.Displays.ForecastDisplay.Update(Weather.Abstractions.WeatherInfo)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Weather.Core.Displays.ForecastDisplay.Display">
+            <inheritdoc/>
+        </member>
+        <member name="T:Weather.Core.Displays.PlainCurrentConditionsDisplay">
+            <summary>
+            Simple, undecorated current-conditions display.
+            Intended to be wrapped by a decorator.
+            </summary>
+        </member>
+        <member name="M:Weather.Core.Displays.PlainCurrentConditionsDisplay.Set(Weather.Abstractions.WeatherInfo)">
+            <summary>Injects the latest reading to be rendered.</summary>
+            <param name="info">The reading.</param>
+        </member>
+        <member name="M:Weather.Core.Displays.PlainCurrentConditionsDisplay.Display">
+            <inheritdoc/>
+        </member>
+        <member name="T:Weather.Core.Displays.StatisticsDisplay">
+            <summary>
+            Observer that maintains average, min, and max temperature.
+            </summary>
+        </member>
+        <member name="M:Weather.Core.Displays.StatisticsDisplay.Update(Weather.Abstractions.WeatherInfo)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Weather.Core.Displays.StatisticsDisplay.Display">
+            <inheritdoc/>
+        </member>
+        <member name="T:Weather.Core.WeatherStation">
+            <summary>
+            Factory for creating display elements.
+            </summary>
+        </member>
+        <member name="T:Weather.Core.WeatherStation.DisplayType">
+            <summary>Types of displays this factory can create.</summary>
+        </member>
+        <member name="M:Weather.Core.WeatherStation.CreateDisplay(Weather.Core.WeatherStation.DisplayType)">
+            <summary>
+            Creates a display for the requested type.
+            For CurrentConditions, returns a decorator that adds timestamp info.
+            </summary>
+            <param name="type">The display type to create.</param>
+            <returns>An <see cref="T:Weather.Abstractions.IDisplay"/> instance (some also implement <see cref="T:Weather.Abstractions.IObserver"/>).</returns>
+        </member>
+        <member name="T:Weather.Core.WeatherData">
+            <summary>
+            Singleton weather data source that also acts as the Subject in the Observer pattern.
+            Generates or accepts measurements and notifies all observers.
+            </summary>
+        </member>
+        <member name="P:Weather.Core.WeatherData.Instance">
+            <summary>Gets the one-and-only instance.</summary>
+        </member>
+        <member name="M:Weather.Core.WeatherData.SetMeasurements(Weather.Abstractions.WeatherInfo)">
+            <summary>
+            Pushes a new weather reading and notifies observers.
+            </summary>
+            <param name="info">The reading to publish.</param>
+        </member>
+        <member name="M:Weather.Core.WeatherData.RegisterObserver(Weather.Abstractions.IObserver)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Weather.Core.WeatherData.RemoveObserver(Weather.Abstractions.IObserver)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Weather.Core.WeatherData.NotifyObservers">
+            <inheritdoc/>
+        </member>
+        <member name="M:Weather.Core.WeatherData.GenerateRandomMeasurements(System.Random)">
+            <summary>
+            Helper to generate a random reading (simulates a weather station).
+            </summary>
+            <param name="rng">Optional RNG (for deterministic tests, pass your own).</param>
+        </member>
+    </members>
+</doc>
